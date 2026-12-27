@@ -1,0 +1,5 @@
+solver/target/
+solver/pkg-st/
+solver/pkg-mt/
+public/
+__pycache__/
